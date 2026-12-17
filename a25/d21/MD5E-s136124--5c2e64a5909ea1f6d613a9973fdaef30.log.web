@@ -1,0 +1,4 @@
+1797490339s 1 https://dandiarchive.s3.amazonaws.com/zarr/90994691-ead2-4979-93d1-914b1be124a8/prd/bof_time/c/1?versionId=NqFYsM0Au8r6jnD7gEj11SAPX4mtMWNl
+1797490339s 1 https://api.dandiarchive.org/api/zarr/90994691-ead2-4979-93d1-914b1be124a8/files?prefix=prd%2Fbof_time%2Fc%2F1&download=true
+1797490339s 1 https://dandiarchive.s3.amazonaws.com/zarr/90994691-ead2-4979-93d1-914b1be124a8/prd/eof_time/c/1?versionId=oPhfVltDdaSaEbi.zVvIeAxb.VojnsqE
+1797490339s 1 https://api.dandiarchive.org/api/zarr/90994691-ead2-4979-93d1-914b1be124a8/files?prefix=prd%2Feof_time%2Fc%2F1&download=true
